@@ -4,10 +4,12 @@
 
 [Download for Android](https://github.com/Gen45/sift-downloads/releases/latest/download/Sift-Android.apk) · [Download for Mac](https://github.com/Gen45/sift-downloads/releases/latest/download/Sift-Mac.zip) · [Release notes and checksums](https://github.com/Gen45/sift-downloads/releases/latest)
 
-## Connect a device
+## Sign in and switch accounts
 
-1. In [Sift on the web](https://sift-seven-fawn.vercel.app/), open **Device keys** and choose **Create device key**. Keep the key private. It gives access to the whole library.
-2. On Android, open **Settings → Private sync**, enter `https://sift-seven-fawn.vercel.app` and paste the key. Choose **Connect and sync**. Your existing local saves will join the library. One Android installation connects to one library.
-3. On Mac, unzip Sift and move the app to Applications. Sign in with a new device key.
+1. [Create an account](https://sift-seven-fawn.vercel.app/) with an email and password, then open the verification link.
+2. On Android, choose **Sign in**. On Mac, unzip Sift, move it to Applications, and open it. Use the email and password you registered on the web.
+3. To switch accounts, choose **Sign out** in Android settings or the Mac sidebar. Sign in with your other account. Each account has its own private library.
+
+On Android, install the update over the previous version to keep your local saves. The first sign-in adds any unassigned saves to that account. Saves already linked to an account stay separate. If you use an access key, choose **Advanced** on Android or **Use an access key** on Mac.
 
 The signed APK is for Android 8 and newer on 64-bit ARM. The Mac build requires Apple silicon and macOS 14 or newer. It is ad-hoc signed and not notarized by Apple. macOS may block opening it. The [web app](https://sift-seven-fawn.vercel.app/) also works without an installation. Local Mac video transcription requires Homebrew Python 3, FFmpeg and whisper.cpp.
