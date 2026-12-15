@@ -7,8 +7,8 @@
 ## Sign in and switch accounts
 
 1. [Create an account](https://sift-seven-fawn.vercel.app/) with an email and password, then open the verification link.
-2. On Android, choose **Sign in**. On Mac, unzip Sift, move it to Applications, and open it. Use the email and password you registered on the web.
-3. To switch accounts, choose **Sign out** in Android settings or the Mac sidebar. Sign in with your other account. Each account has its own private library.
+2. On Android, choose **Sign in**. On Mac, unzip Sift, move it to Applications, and open it. Use your email and password or choose **Magic link**. For a Mac link, open the email on the same Mac and choose **Open Sift** in your browser.
+3. To switch accounts, choose **Sign out** in Settings. On Mac, press **⌘,** or choose **Settings** in the sidebar. Sign in with your other account. Each account has its own private library.
 
 On Android, install the update over the previous version to keep your local saves. The first sign-in adds any unassigned saves to that account. Saves already linked to an account stay separate. If you use an access key, choose **Advanced** on Android or **Use an access key** on Mac.
 
