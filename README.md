@@ -2,7 +2,7 @@
 
 [Create a Sift account or sign in](https://sift-seven-fawn.vercel.app/) to sync a private library across your devices.
 
-[Download for Android](https://github.com/Gen45/sift-downloads/releases/latest/download/Sift-Android.apk) · [Download for Mac](https://github.com/Gen45/sift-downloads/releases/latest/download/Sift-Mac.zip) · [Release notes and checksums](https://github.com/Gen45/sift-downloads/releases/latest)
+[Download for Android](https://github.com/Gen45/sift-downloads/releases/download/v0.7.23/Sift-Android.apk) · [Download for Mac](https://github.com/Gen45/sift-downloads/releases/download/v0.7.18/Sift-Mac.zip) · [Download for Chrome and Dia](https://github.com/Gen45/sift-downloads/releases/download/extension-v1.4.0/Sift-Chrome.zip) · [Release notes and checksums](https://github.com/Gen45/sift-downloads/releases)
 
 ## Sign in and switch accounts
 
